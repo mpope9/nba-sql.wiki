@@ -22,7 +22,7 @@ The best option for Windows users to try out Superset locally is to install an U
         2. `DB_HOST="localhost"`
         3. `DB_USER=superset`
         4. `DB_PASSWORD=superset`
-    3. Run the script!
+    3. Run the script! It'll take a while but we've included some progress bars to show that the script isn't being rate limited (a serious issue). If rate limiting is happening to you (it hangs indefinitely) you need to destroy the database and increase the `--time_between_requests` parameter.
 5. Follow the [regular Superset documentation](https://superset.apache.org/docs/creating-charts-dashboards/first-dashboard) on how to setup databases and datasets, following the [schema provided](https://github.com/mpope9/nba-sql/blob/master/image/NBA-ER.jpg).
 
 Keep in mind, when you build queries in Superset you shouldn't 'pre-aggregate'. Superset basically accepts a query as a view that it saves outside of our Postgres db, then does it's own aggregation. So make general queries that fetch a ton of rows, then do the `SUM`, `AVG`, or whatever inside of Superset.
