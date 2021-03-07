@@ -19,7 +19,7 @@ The best option for Windows users to try out Superset locally is to install an U
     1. Clone this repo (or download the .zip).
     2. Modify the `scripts/create_postgres.sh` file to change the following environment variables.
         1. `DB_NAME="nba"`
-        2. `DB_HOST="superset_db"`
+        2. `DB_HOST="localhost"`
         3. `DB_USER=superset`
         4. `DB_PASSWORD=superset`
     3. Run the script!
