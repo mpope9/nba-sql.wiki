@@ -28,12 +28,13 @@ The best option for Windows users to try out Superset locally is to install an U
 6. Follow the [regular Superset documentation](https://superset.apache.org/docs/creating-charts-dashboards/first-dashboard) on how to setup databases and datasets, following the [schema provided](https://github.com/mpope9/nba-sql/blob/master/image/NBA-ER.jpg).
 7. Go to the `SQL Lab` -> `SQL Editor` tab. Enter the following query:
 ```
-SELECT td3
+SELECT season_id, td3
 FROM player_game_log 
 LEFT JOIN player ON player.player_id = player_game_log.player_id 
 WHERE player.player_name = 'Russell Westbrook';
 ```
 8. Click Run then Explore Data. You should then be able to chart Russell Westbrook's Triple-Doubles for each season he has played. :tada: 
+9. Change Visualization Type from `Table` to `Bar Chart`. Metric should be `SUM(td3)` and SERIES should be `season_id`. Remove the row limit at the bottom, then hit Run. A bar chart should appear.
 
 Keep in mind, when you build queries in Superset you shouldn't 'pre-aggregate'. Superset basically accepts a query as a view that it saves outside of our Postgres db, then does it's own aggregation. So make general queries that fetch a ton of rows, then do the `SUM`, `AVG`, or whatever inside of Superset.
 
