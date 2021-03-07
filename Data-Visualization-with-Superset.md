@@ -18,7 +18,7 @@ Superset is not officially supported on Windows unfortunately. The best option f
     1. Clone this repo (or download the .zip).
     2. Modify the `scripts/create_postgres.sh` file to change the following environment variables.
         1. `DB_NAME="nba"`
-        2. `DB_HOST="superset"`
+        2. `DB_HOST="superset_db"`
         3. `DB_USER=superset`
         4. `DB_PASSWORD=superset`
     3. Run the script!
