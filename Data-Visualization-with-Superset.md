@@ -1,6 +1,6 @@
 Superset Setup Guide
 ---
-[Apache Superset](https://github.com/apache/superset) is a free, kick-ass tool to visualize and explore data. This build will get you started with a bare-bones setup. Superset is awesome in that it is 'infinity scalable'. However, in this tutorial we're going with local hosting for ease of use.
+[Apache Superset](https://github.com/apache/superset) is a free, kick-ass tool to visualize and explore data. This guide will get you started with a bare-bones setup. Superset is awesome in that it is 'infinity scalable'. However, in this tutorial we're going with local hosting for ease of use.
 
 This guide assumes you have Docker and `docker-compose` installed. I've tested this on Linux and OSX. I could not get this functioning with Windows. From the Superset docs: 
 ```
