@@ -1,6 +1,6 @@
 Schema
 ---
-The schema is straight forward and an [Entity Relationship diagram can be found here](https://github.com/mpope9/nba-sql/blob/master/image/NBA-ER.jpg), however the column names are a bit cryptic. Here is an example:
+The schema is straight forward and an [Entity Relationship diagram can be found here](https://github.com/mpope9/nba-sql/blob/master/image/NBA-ER.jpg), however the column names are a bit cryptic. Here is an example of column abbrevs expanded:
 
 ### player_game_log
 |Column|Description|
