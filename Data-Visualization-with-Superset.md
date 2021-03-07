@@ -4,7 +4,8 @@ Superset Setup Guide
 
 This guide assumes you have Docker and `docker-compose` installed. I've tested this on Linux and OSX. I could not get this functioning with Windows. From the Superset docs: 
 ```
-Superset is not officially supported on Windows unfortunately. The best option for Windows users to try out Superset locally is to install an Ubuntu Desktop VM
+Superset is not officially supported on Windows unfortunately. 
+The best option for Windows users to try out Superset locally is to install an Ubuntu Desktop VM
 ```
 
 ### Setup Superset
