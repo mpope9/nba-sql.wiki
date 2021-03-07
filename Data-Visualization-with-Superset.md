@@ -1,6 +1,6 @@
 Superset Setup Guide
 ---
-[Apache Superset](https://github.com/apache/superset) is a free, kick-ass tool to visualize and explore data. This guide will get you started with a bare-bones setup. Superset is awesome in that it is 'infinity scalable'. However, in this tutorial we're going with local hosting for ease of use. We're using version 1.0.1 (released 02/2021), so this _might_ need to be updated for future versions of Superset.
+[Apache Superset](https://github.com/apache/superset) is a free, kick-ass tool to visualize and explore data. This guide will get you started with a bare-bones setup. Superset is awesome in that it is 'infinity scalable'. However, in this tutorial we're going with local hosting for ease of use. Superset comes with a Postgres database by default, so we're going to lean on that. With that in mind, this tutorial will work for an external Postgres / MySQL database too. We're using version 1.0.1 (released 02/2021), so this _might_ need to be updated for future versions of Superset.
 
 This guide assumes you have Docker and `docker-compose` installed. I've tested this on Linux and OSX. I could not get this functioning with Windows. From the Superset docs: 
 ```
