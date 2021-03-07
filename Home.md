@@ -2,7 +2,10 @@ nba-sql
 ---
 This is the nba-sql database.
 
-The project grew out of the desire for a free NBA dataset that is queryable using SQL. Existing solutions, like [nba_api](https://github.com/swar/nba_api) looked interesting and feature rich, but had several issues. Existing databases are build off of similar data but are hidden behind paywalls. Providing the code (and potentially only the code) to build such a database is desirable over a centrally hosted database with pay walled access. Existing websites are rich in features but doing analysis is extremely cumbersome. The data may go back further, but it is impossible to use this data with tools like Apache Superset or Tableau.
+The project grew out of the desire for a free NBA dataset that is queryable using SQL. 
+* Existing solutions, like [nba_api](https://github.com/swar/nba_api) looked interesting and feature rich, but had several issues with relational queryability. 
+* Existing databases are built off of similar data but are hidden behind paywalls. Providing the code (and potentially only the code) to build a similar database is desirable over a centrally hosted database with pay walled access. Most (if not all) personal use cases do not need the power and reliability of a hosted database. Hosting locally has speed and agility so far.
+* Existing websites are rich in features for player and team comparisons but doing analysis is extremely cumbersome. The data may go back further, but it is impossible to use their data with tools like Apache Superset or Tableau.
 
 Goals
 ---
