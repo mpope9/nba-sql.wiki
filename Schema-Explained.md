@@ -1,10 +1,13 @@
 Schema
 ---
-The schema is straight forward and an [Entity Relationship diagram can be found here](https://github.com/mpope9/nba-sql/blob/master/image/NBA-ER.jpg), however the column names are a bit cryptic. The following expands abbreviations found in the tables and explains the role of some constant tables.
 
 #### Table of Contents
 * [player_game_log](#player_game_log)
 * [event_message_type](#event_message_type)
+
+The schema is straight forward and an [Entity Relationship diagram can be found here](https://github.com/mpope9/nba-sql/blob/master/image/NBA-ER.jpg), however the column names are a bit cryptic. The following expands abbreviations found in the tables and explains the role of some constant tables.
+
+***
 
 ### player_game_log
 |Column|Description|
