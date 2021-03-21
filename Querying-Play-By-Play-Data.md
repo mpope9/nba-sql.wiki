@@ -1,8 +1,14 @@
 # Play By Play
+
+### Table of Contents
+* [event_msg_action_type](#event_msg_action_type)
+* [Example Query](#example_query)
+
 Play by play data is queryable, however it is a but cumbersome at the moment. A single row in the `play_by_play` table contains up to three player's participation. There is a `event_message_type` enum foreign key to a table that acts as an enum for high level descriptions. There is also the `eent_msg_action_type` field, which is a more indepth description for each `event_message_type`, and it has 88 possible values for each `event_message_type`. However, there are no good available resources for the possible values and we have an open issue here to address this: https://github.com/mpope9/nba-sql/issues/12. Storing these id -> description would greatly help with querying specific plays.
 
 ***
 
+### event_msg_action_type
 Here are the possible play classifications:
 |id|string|
 |--|------|
@@ -21,7 +27,8 @@ Here are the possible play classifications:
 |13|PERIOD_END|
 |18|UNKNOWN|
 
-This can be used to query for specific plays. The following example is for querying for player_ids that were involved in rebound plays:
+### Example Query
+The above table can be used to query for specific plays. The following example is for querying for player_ids that were involved in rebound plays:
 ```sql
 SELECT player_id1, player_id2, player_id3 FROM play_by_play
 LEFT JOIN event_message_type ON play_by_play.event_msg_type = event_message_type.id
