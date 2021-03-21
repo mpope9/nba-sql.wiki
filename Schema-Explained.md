@@ -1,6 +1,10 @@
 Schema
 ---
-The schema is straight forward and an [Entity Relationship diagram can be found here](https://github.com/mpope9/nba-sql/blob/master/image/NBA-ER.jpg), however the column names are a bit cryptic. Here is an example of column abbrevs expanded:
+The schema is straight forward and an [Entity Relationship diagram can be found here](https://github.com/mpope9/nba-sql/blob/master/image/NBA-ER.jpg), however the column names are a bit cryptic. The following expands abbreviations found in the tables and explains the role of some constant tables.
+
+#### Table of Contents
+* [player_game_log](#player_game_log)
+* [event_message_type](#event_message_type)
 
 ### player_game_log
 |Column|Description|
@@ -37,3 +41,22 @@ The schema is straight forward and an [Entity Relationship diagram can be found 
 |nba_fantasy_points|Fantasy point total|
 |dd2|Double-doubles|
 |td3|Triple-doubles|
+
+### event_message_type
+The `event_message_type` table is an enum to filter types of plays in the `play_by_play` table. [The `play_by_play` wiki has more information on how to use it](https://github.com/mpope9/nba-sql/wiki/Querying-Play-By-Play-Data). Here is it's definition:
+|id|string|
+|--|------|
+|1|FIELD_GOAL_MADE|
+|2|FIELD_GOAL_MISSED|
+|3|FREE_THROW|
+|4|REBOUND|
+|5|TURNOVER|
+|6|FOUL|
+|7|VIOLATION|
+|8|SUBSTITUTION|
+|9|TIMEOUT|
+|10|JUMP_BALL|
+|11|EJECTION|
+|12|PERIOD_BEGIN|
+|13|PERIOD_END|
+|18|UNKNOWN|
