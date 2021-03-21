@@ -1,5 +1,9 @@
 # Play By Play
-Play by play data is queryable, however it is a but cumbersome at the moment. A single row in the `play_by_play` table contains up to three player's participation. There is a `event_message_type` enum foreign key to a table that acts as an enum for high level descriptions. Here are the possible play classifications:
+Play by play data is queryable, however it is a but cumbersome at the moment. A single row in the `play_by_play` table contains up to three player's participation. There is a `event_message_type` enum foreign key to a table that acts as an enum for high level descriptions. There is also the `eent_msg_action_type` field, which is a more indepth description for each `event_message_type`, and it has 88 possible values for each `event_message_type`. However, there are no good available resources for the possible values and we have an open issue here to address this: https://github.com/mpope9/nba-sql/issues/12. Storing these id -> description would greatly help with querying specific plays.
+
+***
+
+Here are the possible play classifications:
 |id|string|
 |--|------|
 |1|FIELD_GOAL_MADE|
