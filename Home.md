@@ -7,6 +7,14 @@ The project grew out of the desire for a free NBA dataset that is queryable usin
 * Existing databases are built off of similar data but are hidden behind paywalls. Providing the code (and potentially only the code) to build a similar database is desirable over a centrally hosted database with pay walled access. Most (if not all) personal use cases do not need the power and reliability of a hosted database. Hosting locally has speed and agility so far.
 * Existing websites are rich in features for player and team comparisons but doing analysis is extremely cumbersome. The data may go back further, but it is impossible to use their data with tools like Apache Superset or Tableau.
 
+Usage
+---
+Go to the [Releases](https://github.com/mpope9/nba-sql/releases) section to find the latest release. This is a file named `nba.sql.xz`, compressed using xz. The following bash commands can be used to uncompress the file and load it into your database.
+```
+xz -d nba.sql.xz
+psql -U <USERNAME> <DBNAME> < nba.sql
+```
+
 Goals
 ---
 * Reduce data duplication.
