@@ -46,3 +46,28 @@ where
 	period <= 4
 order by total_time_remaining desc;
 ```
+
+## Counting Misses
+Want to find the players with the most misses?
+```sql
+SELECT p.player_name, count(*) AS total 
+FROM play_by_play 
+LEFT JOIN player p on p.player_id = player1_id 
+WHERE 
+  home_description LIKE 'MISS%' 
+  OR visitor_description like 'MISS%' 
+GROUP BY p.player_name 
+ORDER BY total DESC;
+```
+
+How about by period?
+```sql
+SELECT p.player_name, count(*) AS total, period
+FROM play_by_play
+LEFT JOIN player p on p.player_id = player1_id
+WHERE
+  home_description LIKE 'MISS%'
+  OR visitor_description like 'MISS%'
+GROUP BY p.player_name, period
+ORDER BY total DESC;
+```
