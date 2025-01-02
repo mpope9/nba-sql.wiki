@@ -71,3 +71,11 @@ WHERE
 GROUP BY p.player_name, period
 ORDER BY total DESC;
 ```
+
+## Unique Stat Lines
+```
+SELECT COUNT(*) FROM (
+  SELECT DISTINCT fgm, fga, fgm, fga, fg3m, fg3a, ftm, fta, oreb, dreb, stl, bl
+  FROM player_game_log
+) AS stat_line
+```
